@@ -1,3 +1,0 @@
-alerts webhook
-https://hooks.slack.com/services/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
-backup_blob: xwASpcQb0foVGyW3KvMJHc9wj9otlNFfmF0Bt3PjDtB=
